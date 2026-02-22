@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --color-brand-50: #eff8ff;
+  --color-brand-100: #dbeefe;
+  --color-brand-200: #bfe0fe;
+  --color-brand-300: #93ccfd;
+  --color-brand-400: #60affa;
+  --color-brand-500: #3b8ff6;
+  --color-brand-600: #2570eb;
+  --color-brand-700: #1d5bd8;
+  --color-brand-800: #1e4baf;
+  --color-brand-900: #1e418a;
+  --color-brand-950: #172954;
+
+  --color-accent-50: #fef9ec;
+  --color-accent-100: #fcefc9;
+  --color-accent-200: #f9dd8e;
+  --color-accent-300: #f5c54e;
+  --color-accent-400: #f3b026;
+  --color-accent-500: #ec930d;
+  --color-accent-600: #d16f08;
+  --color-accent-700: #ad4e0b;
+  --color-accent-800: #8d3d10;
+  --color-accent-900: #743310;
+  --color-accent-950: #431904;
+
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-slate-800);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
